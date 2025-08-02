@@ -169,10 +169,4 @@ For questions or issues:
 - Validate HTML and CSS
 - Test on different devices and browsers
 
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
-**Built with ❤️ for community service organizations** 
+ 
